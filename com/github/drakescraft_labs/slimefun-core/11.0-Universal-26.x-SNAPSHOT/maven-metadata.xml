@@ -3,21 +3,27 @@
   <groupId>com.github.drakescraft_labs</groupId>
   <artifactId>slimefun-core</artifactId>
   <versioning>
-    <lastUpdated>20261124023000</lastUpdated>
+    <lastUpdated>20261130130012</lastUpdated>
     <snapshot>
-      <timestamp>20261124.023000</timestamp>
-      <buildNumber>3</buildNumber>
+      <timestamp>20261130.130012</timestamp>
+      <buildNumber>4</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>11.0-Universal-26.x-20261124.023000-3</value>
-        <updated>20261124023000</updated>
+        <extension>jar</extension>
+        <value>11.0-Universal-26.x-20261130.130012-4</value>
+        <updated>20261130130012</updated>
       </snapshotVersion>
       <snapshotVersion>
+        <extension>pom</extension>
+        <value>11.0-Universal-26.x-20261130.130012-4</value>
+        <updated>20261130130012</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>11.0-Universal-26.x-20261124.023000-3</value>
-        <updated>20261124023000</updated>
+        <value>11.0-Universal-26.x-20261130.130012-4</value>
+        <updated>20261130130012</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

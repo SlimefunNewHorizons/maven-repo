@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.github.drakescraft_labs</groupId>
+  <artifactId>slimefun-core</artifactId>
+  <version>11.0-Universal-26.x-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>slimefun-core</name>
+  <description>Slimefun core for the DrakesCraft 26.x line (Java 25), built from SlimefunNewHorizons/Slimefun6 at a5bf21f.</description>
+  <url>https://github.com/SlimefunNewHorizons/Slimefun6</url>
+  <licenses>
+    <license>
+      <name>GNU General Public License v3.0</name>
+      <url>https://github.com/SlimefunNewHorizons/Slimefun6/blob/main/LICENSE</url>
+    </license>
+  </licenses>
+</project>
